@@ -1,8 +1,8 @@
 class Avair < Formula
   desc "Command-line access to Avair campaigns, playbooks, tasks, and tools"
   homepage "https://www.avair.ai/resources/cli"
-  url "https://registry.npmjs.org/@avair/cli/-/cli-0.2.3.tgz"
-  sha256 "2921013841bae5496abc8f041204c77b7741ca5cc2ae8bc3d91e1a7bd8582398"
+  url "https://registry.npmjs.org/@avair/cli/-/cli-0.2.4.tgz"
+  sha256 "5697c231a30f8493d809e8e11f03028353e823c54e8c41a5eb9a83cceb4c5a38"
   license "MIT"
 
   depends_on "node@22"
